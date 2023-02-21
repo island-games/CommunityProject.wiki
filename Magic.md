@@ -1,11 +1,12 @@
 # Fire
 ## Fire Ball
-## Right of Fire
+## Ring of Fire
+## Palm of Fire
 
 # Ice
 ## Ice Ball
 ## Ice Sheild
-
+## Ground Freeze
 
 # Electricity
 ## Ball Lightning

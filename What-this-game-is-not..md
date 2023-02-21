@@ -1,0 +1,6 @@
+- No platforming.
+- Not an open world.
+- No character customization.
+- No branching story.
+- No stamina meter.
+- No classes.

@@ -1,1 +1,9 @@
-List of spells
+# Fire
+
+# Ice
+
+# Electricity
+
+# Dark
+
+# Light

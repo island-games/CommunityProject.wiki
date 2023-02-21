@@ -1,5 +1,4 @@
 # Non-Negotiable
-***
 - No platforming.
 - Not an open world.
 - No stamina meter.

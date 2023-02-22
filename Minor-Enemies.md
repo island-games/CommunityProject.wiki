@@ -1,1 +1,36 @@
-Minor Enemies
+# Traditional Monsters
+
+## Goblin Solider
+
+## Goblin General
+
+## Ogre
+
+## Stone Troll
+
+## Cave Troll
+
+# Magic
+
+## Evil Wizard
+
+## Reanimated Skeleton
+
+## Fairy
+
+## Witch
+
+# Human
+
+## Bandit
+
+## Bandit Leader
+
+## Solider
+
+## Gaurd
+
+## Archer
+
+
+

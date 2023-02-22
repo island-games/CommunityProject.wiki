@@ -1,5 +1,7 @@
 # Traditional Monsters
 
+## Banshee
+
 ## Goblin Solider
 
 ## Goblin General

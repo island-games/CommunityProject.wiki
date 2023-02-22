@@ -20,6 +20,10 @@
 
 ## Witch
 
+## Mimic
+
+## Possessed Tree
+
 # Human
 
 ## Bandit

@@ -1,3 +1,15 @@
+# Nature
+
+## Giant Rat
+
+## Bat
+
+## Wolf
+
+## Bear
+
+## Hornet
+
 # Traditional Monsters
 
 ## Banshee

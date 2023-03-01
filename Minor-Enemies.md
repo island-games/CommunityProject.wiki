@@ -46,7 +46,7 @@
 
 ## Solider
 
-## Gaurd
+## Guard
 
 ## Archer
 

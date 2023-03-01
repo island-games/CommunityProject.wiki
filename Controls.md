@@ -15,7 +15,7 @@
 * **Start** - Pause 
 
 # Spell Mode
-The following controls only occur while holding the left trigger.
+The following controls only occur while holding the Left Bumper.
 
 * **Left Stick** - Movement
 * **Right Stick** - Rotate camera
@@ -23,12 +23,11 @@ The following controls only occur while holding the left trigger.
 * **Pad Right** - Spell slot 3
 * **Pad Up** -  Spell slot 2
 * **Pad Down** - Spell slot 4
-* **Holding L** - Access spell mode. In spell mode, the pad and face buttons can cast spells. Allowing for up to 8 spells at one time.
-* **Holding R** - Locks onto the closes enemy.
+* **R (Hold)** - Locks onto the closes enemy.
 * **Cross** - Spell slot 4
 * **Circle** - Spell slot 3
 * **Square** - Spell slot 1
 * **Triangle** - Spell slot 2
-* **Select **- Display Map
-* **Start **- Pause 
+* **Select**- Display Map
+* **Start**- Pause 
 

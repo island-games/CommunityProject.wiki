@@ -5,12 +5,12 @@
 * **Pad Right** - Item Slot 3
 * **Pad Up** - Item Slot 2
 * **Pad Down** - Item Slot 4
-* **Holding L** - Access spell mode. In spell mode, the pad and face buttons can cast spells. Allowing for up to 8 spells at one time.
-* **Holding R** - Locks onto the closes enemy.
-* **Cross** (While not holding L) - Run/Interact
-* **Circle** (While not holding L) - Block/Roll
-* **Square **(While not holding L) - Light Attack
-* **Triangle** (While not holding L) - Heavy Attack
+* **L (Hold)** - Access spell mode. In spell mode, the pad and face buttons can cast spells. Allowing for up to 8 spells at one time.
+* **R (Hold)** - Locks onto the closes enemy.
+* **Cross** - Run/Interact
+* **Circle** - Block/Roll
+* **Square** - Light Attack
+* **Triangle** - Heavy Attack
 * **Select** - Display Map
 * **Start** - Pause 
 

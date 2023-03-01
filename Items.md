@@ -21,6 +21,23 @@
 * Revives the player upon death.
 * The player can only hold one at a time.
 
+## Apple 
+* Recovers 5 health points
+* The player can hold 10.
+
+## Pie 
+* Recovers 10 health points;
+* The player can hold 10
+
+## Meat
+* Recovers 15 health points.
+* The player can hold 10.
+
+## Potatoes
+* Recovers 5 health points.
+* The player can hold 10.
+
+
 
 # Key Items
 
